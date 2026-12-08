@@ -1,0 +1,2 @@
+# python-practice
+Repository for my personal Python Projects contained within 3 folders: Beginner, Intermediate, Difficult. Purpose of these projects is to build my ability to code in the Python programming language.
