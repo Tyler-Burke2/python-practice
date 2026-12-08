@@ -3,3 +3,4 @@ Repository for my personal Python Projects contained within 3 folders: Beginner,
 
 Projects:
 - Simple Calculator - (Addition, Subtraction, Multiplication, Division)
+- Guessing Game - (User has to guess a number between 1-100 until they guess correctly.)
