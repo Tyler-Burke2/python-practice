@@ -6,3 +6,4 @@ Projects:
 - Guessing Game - (User has to guess a number between 1-100 until they guess correctly.)
 - File Sorter - (Generates test folders and files and then automatically sorts files into correct folders based on file extensions.)
 - JSON Reader - (Iterates through a dictionary and then allows the user to filter the results)
+- To-Do List - (User can add, view, and delete items from a to-do list)
