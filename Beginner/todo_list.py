@@ -1,3 +1,4 @@
+# Define Functions
 def add_task(tasks):
     tasks.append(input("\nType your new task here:\n"))
     input("Task added successfully!")
@@ -14,8 +15,10 @@ def remove_task(tasks):
     else:
         input("That number is not on the list.\nPress enter to continue.")
 
+# Create list of tasks
 tasks = []
 
+# Main Loop
 while True:
     print("TO-DO LIST:")
     choice = input("Which number you like to do?\n\n(1) Add Task\n(2) View Tasks\n(3) Remove Task\n(4) Quit\n\n")
