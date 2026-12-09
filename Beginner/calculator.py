@@ -1,10 +1,12 @@
 print("What kind of math problem are you going to be doing today?")
 
+# MAIN LOOP
 while True:
     operator = input("Addition, Subtraction, Multiplication, or Division? ")
     first_num = float(input("What is the first number you will be working with today? "))
     second_num = float(input("What is the second number you will be working with today? "))
 
+    # MATH LOGIC
     if operator == "Addition":
         addition = first_num + second_num
         print(f"{first_num} + {second_num} = {addition}")

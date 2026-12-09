@@ -30,8 +30,6 @@ with open("sorter_test_folder/word.doc", "w") as file:
 with open("sorter_test_folder/word0.xyz", "w") as file:
     file.write("hello")
 
-
-
 # SORTING ALGORITHM
 for filename in os.listdir(folder):
     print(filename)
