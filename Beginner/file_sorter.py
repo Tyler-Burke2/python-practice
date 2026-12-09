@@ -30,26 +30,30 @@ with open("sorter_test_folder/word.doc", "w") as file:
 with open("sorter_test_folder/word0.xyz", "w") as file:
     file.write("hello")
 
-# SORTING ALGORITHM
-for filename in os.listdir(folder):
-    print(filename)
-    name, extension = os.path.splitext(filename)
-    print(extension)
-    if extension == ".txt":
-        os.makedirs(f"{folder}/txt", exist_ok=True)
-        shutil.move(f"{folder}/{filename}", f"{folder}/txt/{filename}")
-    elif extension == ".png":
-        os.makedirs(f"{folder}/png", exist_ok=True)
-        shutil.move(f"{folder}/{filename}", f"{folder}/png/{filename}")
-    elif extension == ".jpg":
-        os.makedirs(f"{folder}/jpg", exist_ok=True)
-        shutil.move(f"{folder}/{filename}", f"{folder}/jpg/{filename}")
-    elif extension == ".pdf":
-        os.makedirs(f"{folder}/pdf", exist_ok=True)
-        shutil.move(f"{folder}/{filename}", f"{folder}/pdf/{filename}")
-    elif extension == ".doc":
-        os.makedirs(f"{folder}/doc", exist_ok=True)
-        shutil.move(f"{folder}/{filename}", f"{folder}/doc/{filename}")
-    else:
-        os.makedirs(f"{folder}/misc", exist_ok=True)
-        shutil.move(f"{folder}/{filename}", f"{folder}/misc/{filename}")
+decision = input("Would you like to sort the files? (Y/N)")
+if decision == "Y":
+    # SORTING ALGORITHM
+    for filename in os.listdir(folder):
+        print(filename)
+        name, extension = os.path.splitext(filename)
+        print(extension)
+        if extension == ".txt":
+            os.makedirs(f"{folder}/txt", exist_ok=True)
+            shutil.move(f"{folder}/{filename}", f"{folder}/txt/{filename}")
+        elif extension == ".png":
+            os.makedirs(f"{folder}/png", exist_ok=True)
+            shutil.move(f"{folder}/{filename}", f"{folder}/png/{filename}")
+        elif extension == ".jpg":
+            os.makedirs(f"{folder}/jpg", exist_ok=True)
+            shutil.move(f"{folder}/{filename}", f"{folder}/jpg/{filename}")
+        elif extension == ".pdf":
+            os.makedirs(f"{folder}/pdf", exist_ok=True)
+            shutil.move(f"{folder}/{filename}", f"{folder}/pdf/{filename}")
+        elif extension == ".doc":
+            os.makedirs(f"{folder}/doc", exist_ok=True)
+            shutil.move(f"{folder}/{filename}", f"{folder}/doc/{filename}")
+        else:
+            os.makedirs(f"{folder}/misc", exist_ok=True)
+            shutil.move(f"{folder}/{filename}", f"{folder}/misc/{filename}")
+else:
+    print("Goodbye")
