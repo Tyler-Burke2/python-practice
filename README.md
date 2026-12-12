@@ -1,14 +1,33 @@
-# python-practice
-Repository for my personal Python Projects contained within 3 folders: Beginner, Intermediate, Difficult. Purpose of these projects is to build my ability to code in the Python programming language.
+# Python Practice
 
-# Projects:
-## Beginner:
-- Simple Calculator - (Addition, Subtraction, Multiplication, Division)
-- Guessing Game - (User has to guess a number between 1-100 until they guess correctly.)
-- File Sorter - (Generates test folders and files and then automatically sorts files into correct folders based on file extensions.)
-- JSON Reader - (Iterates through a dictionary and then allows the user to filter the results)
-- To-Do List - (User can add, view, and delete items from a to-do list)
+A collection of Python projects I'm building to strengthen my
+programming skills, organized by difficulty: Beginner,
+Intermediate, and Difficult.
 
-## Intermediate:
-- Snake - (Created the game, Snake, in Python using pygame)
-- Auto File Sorter - (Sorts my downloads folder based on file extensions and only sorts files 3 days old or older)
+## Beginner
+
+- **Simple Calculator** — Addition, subtraction, multiplication,
+  and division with input validation and a repeat loop
+- **Guessing Game** — Guess a random number between 1–100 with
+  higher/lower feedback and attempt tracking
+- **File Sorter** — Generates test files, then sorts them into
+  folders by file extension
+- **JSON Reader** — Loads JSON data and lets the user filter
+  results by category
+- **To-Do List** — Menu-driven app to add, view, and delete
+  tasks using functions
+
+## Intermediate
+
+- **Snake** — The classic Snake game built with pygame:
+  arrow-key steering, food spawning, growth, wall and
+  self-collision detection, and score display
+- **Auto File Sorter** — Automatically sorts my Downloads
+  folder by file extension, but only files 3 days old or
+  older. Includes dry-run preview, duplicate protection,
+  and move logging
+
+## Concepts Practiced
+
+Loops, functions, conditionals, file handling, JSON data,
+error handling, game loops, and automation
