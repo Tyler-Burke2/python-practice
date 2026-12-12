@@ -1,0 +1,422 @@
+2026-12-12 16:53:22.393133 - Moved images.zip to Other
+2026-12-12 16:53:22.397182 - Moved polsc110_document_onlineWriting(gs120).pdf to Documents
+2026-12-12 16:53:22.399225 - Moved gemini-code-1792110596412.json to Other
+2026-12-12 16:53:22.400410 - Moved NUTR150_Cheat_Sheet_final.pdf to Documents
+2026-12-12 16:53:22.402517 - Moved House-4--Streamline-Ultimate.svg to Other
+2026-12-12 16:53:22.404243 - Moved secondaryLanding.fafsa2.whatisFafsa.video.url to Other
+2026-12-12 16:53:22.406461 - Moved QuickFacts_Volcanoes_2022.pdf to Documents
+2026-12-12 16:53:22.407595 - Moved googlechrome.dmg to Other
+2026-12-12 16:53:22.410886 - Moved IMG_5654.heic to Pictures
+2026-12-12 16:53:22.412556 - Moved Earth-1--Streamline-Plump.svg to Other
+2026-12-12 16:53:22.414292 - Moved FB_IMG_1686535911735.jpg to Pictures
+2026-12-12 16:53:22.416030 - Moved Michael Jackson - Smooth Criminal [Lyrics].mp3 to Other
+2026-12-12 16:53:22.418280 - Moved Roblox (1).dmg to Other
+2026-12-12 16:53:22.420462 - Moved IMG_20250506_115130208_HDR.jpg to Pictures
+2026-12-12 16:53:22.422523 - Moved Bias_in_the_News_Report_Daniel_Tshibindi.pdf to Documents
+2026-12-12 16:53:22.426622 - Moved Task #2--Squeeze Theorem Activity.pdf to Documents
+2026-12-12 16:53:22.428722 - Moved CourierF165372_031R8TAK0CA.PDF to Documents
+2026-12-12 16:53:22.431650 - Moved image0.jpeg to Pictures
+2026-12-12 16:53:22.434455 - Moved tyler-burke-zipline-guide-cover-letter.pdf to Documents
+2026-12-12 16:53:22.437481 - Moved Project 4 Optimization (1).pdf to Documents
+2026-12-12 16:53:22.438923 - Moved Superstar_Accounts_Practice_START-1.xlsx to Other
+2026-12-12 16:53:22.505325 - Moved 100_1126.jpg to Pictures
+2026-12-12 16:53:22.507384 - Moved IMG_4689.jpeg to Pictures
+2026-12-12 16:53:22.510828 - Moved 1000015013.png to Pictures
+2026-12-12 16:53:22.531799 - Moved TylerBaseball(2).jpg to Pictures
+2026-12-12 16:53:22.533380 - Moved IMG_1337.jpg to Pictures
+2026-12-12 16:53:22.535238 - Moved Thanksgiving 2007-Jan 16 035.jpg to Pictures
+2026-12-12 16:53:22.536440 - Moved NUTR_150_Final_Exam_Resource_Document-6.pdf to Documents
+2026-12-12 16:53:22.538257 - Moved topo_pattern.png to Pictures
+2026-12-12 16:53:22.539309 - Moved IMG_20260720_205401736_AE.jpg to Pictures
+2026-12-12 16:53:22.540735 - Moved CSE300_Interview_Report_1_Benjamin_Burke.docx to Documents
+2026-12-12 16:53:22.544135 - Moved lv_0_20260709130949.mp4 to Videos
+2026-12-12 16:53:22.548165 - Moved Task #5--Exploring the Product Rule-3 (1).pdf to Documents
+2026-12-12 16:53:22.550432 - Moved ChatGPT Image Nov 23, 2025, 10_26_38 PM.png to Pictures
+2026-12-12 16:53:22.551525 - Moved CaseStudiesREVIEW.pptx to Documents
+2026-12-12 16:53:22.552530 - Moved Setup.exe to Other
+2026-12-12 16:53:22.555320 - Moved BYUI Job Board Resume (1).pdf to Documents
+2026-12-12 16:53:22.556433 - Moved Setup Worksheet (1).pdf to Documents
+2026-12-12 16:53:22.558568 - Moved ~$l200c_document_unit1VideoStudy.docx to Documents
+2026-12-12 16:53:22.559591 - Moved 20211219_170558.jpg to Pictures
+2026-12-12 16:53:22.561622 - Moved Ordering Report (1).docx to Documents
+2026-12-12 16:53:22.562704 - Moved Messenger_creation_41234BF0-A603-452E-B6EB-3E840B3880A7.jpeg to Pictures
+2026-12-12 16:53:22.563919 - Moved 100_0825.jpg to Pictures
+2026-12-12 16:53:22.565065 - Moved Offical_Resume (1).pdf to Documents
+2026-12-12 16:53:22.566656 - Moved Tyler_Burke_Cover_Letter.docx to Documents
+2026-12-12 16:53:22.568391 - Moved Progress Report - 1114 (1).docx to Documents
+2026-12-12 16:53:22.570115 - Moved rel200c_document_shareItTemplate.docx to Documents
+2026-12-12 16:53:22.571952 - Moved retro_replay_inventory.csv to Other
+2026-12-12 16:53:22.573576 - Moved received_761898652501926.jpeg to Pictures
+2026-12-12 16:53:22.575437 - Moved New Madrid Earthquake.pptx to Documents
+2026-12-12 16:53:22.576572 - Moved Tyler_Dec2014.JPG to Pictures
+2026-12-12 16:53:22.578094 - Moved IMG_20260208_094703646_HDR_AE.jpg to Pictures
+2026-12-12 16:53:22.581022 - Moved ba211_document_actonMBAEntrepreneur.pdf to Documents
+2026-12-12 16:53:22.582149 - Moved Tyler_Burke_CSE212_TA_Cover_Letter.pdf to Documents
+2026-12-12 16:53:22.583190 - Moved arrow.svg to Other
+2026-12-12 16:53:22.585062 - Moved mysql-workbench-community-8.0.40-macos-arm64.dmg to Other
+2026-12-12 16:53:22.586299 - Moved Offical_Resume.pdf to Documents
+2026-12-12 16:53:22.587386 - Moved UFO_5-removebg-preview.png to Pictures
+2026-12-12 16:53:22.588913 - Moved IMG_20251213_122357751_HDR.jpg to Pictures
+2026-12-12 16:53:22.590557 - Moved the last one baby!! (1).docx to Documents
+2026-12-12 16:53:22.593390 - Moved rel200c_document_unit2VideoStudy.docx to Documents
+2026-12-12 16:53:22.595026 - Moved internship-applications.zip to Other
+2026-12-12 16:53:22.596310 - Moved 1000015014.jpg to Pictures
+2026-12-12 16:53:22.598011 - Moved FastTrack Report Note Sheet.pdf to Documents
+2026-12-12 16:53:22.599096 - Moved NUTR_150_Week 13_Case Study_Marina_FoodRecord_NCP-2.docx to Documents
+2026-12-12 16:53:22.600088 - Moved cse300_week04_report.docx to Documents
+2026-12-12 16:53:22.602205 - Moved received_940944896986699.jpeg to Pictures
+2026-12-12 16:53:22.603242 - Moved unofficial_transcript.pdf to Documents
+2026-12-12 16:53:22.604202 - Moved IMG_4692.jpeg to Pictures
+2026-12-12 16:53:22.605223 - Moved IMG_3784.jpeg to Pictures
+2026-12-12 16:53:22.606603 - Moved ITM 300 Hands-on Exam 3 Logan M (complete).docx to Documents
+2026-12-12 16:53:22.607620 - Moved IMG_20260130_191817156_HDR_AE.jpg to Pictures
+2026-12-12 16:53:22.608369 - Moved IMG_9181.jpg to Pictures
+2026-12-12 16:53:22.608893 - Moved IMG_20250725_214047260_BURST000_COVER_TOP_AE (1).jpg to Pictures
+2026-12-12 16:53:22.609740 - Moved 20170605_135910.jpg to Pictures
+2026-12-12 16:53:22.610723 - Moved CSE300_Interview_Report_3_Derek_Sorensen_LDS.docx to Documents
+2026-12-12 16:53:22.611725 - Moved DSC_1771.NEF to Other
+2026-12-12 16:53:22.613510 - Moved waste_report.pdf to Documents
+2026-12-12 16:53:22.614780 - Moved Daily, Lesson Plan, and Stats 2026.xlsx to Other
+2026-12-12 16:53:22.615731 - Moved 1000015015.jpg to Pictures
+2026-12-12 16:53:22.617513 - Moved Notecatcher- Discrimination through Social Media.docx to Documents
+2026-12-12 16:53:22.619257 - Moved ITM 300 Hands-on Exam 3.docx to Documents
+2026-12-12 16:53:22.619997 - Moved Compass-1--Streamline-Ultimate.svg to Other
+2026-12-12 16:53:22.620525 - Moved 20170529_131501.jpg to Pictures
+2026-12-12 16:53:22.621445 - Moved 1000015017.jpg to Pictures
+2026-12-12 16:53:22.622770 - Moved GESCI 201 (1).kmz to Other
+2026-12-12 16:53:22.623732 - Moved Greedy Report.docx to Documents
+2026-12-12 16:53:22.624558 - Moved Tangled - I've Got a Dream (HD) - ArchieBuld (1080p).mp4 to Videos
+2026-12-12 16:53:22.625417 - Moved image1.jpeg to Pictures
+2026-12-12 16:53:22.626517 - Moved Task #6--Chain Rule & Composition of Functions.pdf to Documents
+2026-12-12 16:53:22.627607 - Moved 100_0823.jpg to Pictures
+2026-12-12 16:53:22.628891 - Moved Unit_1_Exam_Cheat_Sheet_v2.pdf to Documents
+2026-12-12 16:53:22.629993 - Moved ECEN_106-Final_Project_Report_Template.docx to Documents
+2026-12-12 16:53:22.630526 - Moved IMG_20251213_153047203_HDR_AE.jpg to Pictures
+2026-12-12 16:53:22.631874 - Moved 006.jpg to Pictures
+2026-12-12 16:53:22.632728 - Moved Gemini_Generated_Image_9bjwuo9bjwuo9bjw.png to Pictures
+2026-12-12 16:53:22.633155 - Moved 2026-2027 Marital Status Update Request.pdf to Documents
+2026-12-12 16:53:22.635027 - Moved NUTR150_W02_Group_Discussion_Guidelines.pdf to Documents
+2026-12-12 16:53:22.636419 - Moved ~$gitalHealthLab.docx to Documents
+2026-12-12 16:53:22.637420 - Moved w26-teach-02-Tyler-Burke2-main.zip to Other
+2026-12-12 16:53:22.638405 - Moved 1000015888.heic to Pictures
+2026-12-12 16:53:22.639587 - Moved Citizenship Faith American Government-8-Moving Forward with Purpose.pdf to Documents
+2026-12-12 16:53:22.640706 - Moved 11765194455_bbb5ae6baa_o.jpg to Pictures
+2026-12-12 16:53:22.642311 - Moved _C8A9540.jpg to Pictures
+2026-12-12 16:53:22.643587 - Moved Job_Announcement_AI_Analysis.docx to Documents
+2026-12-12 16:53:22.645157 - Moved 20150819_193357-1.jpg to Pictures
+2026-12-12 16:53:22.646404 - Moved IMG_4139.jpeg to Pictures
+2026-12-12 16:53:22.648195 - Moved ITM 300 Skills Lab 9 – Amazon ELB and Auto Scaling (1).docx to Documents
+2026-12-12 16:53:22.650241 - Moved ACCTG_210_Exam_2_Cheat_Sheet.pdf to Documents
+2026-12-12 16:53:22.652097 - Moved stepwise_debugging_v2.c to Other
+2026-12-12 16:53:22.653485 - Moved friend_tracker (1).erl to Other
+2026-12-12 16:53:22.655111 - Moved game_show.zip to Other
+2026-12-12 16:53:22.656210 - Moved Georges BIZET - Menuet de L'Arlésienne (OP. 23) - (Piano Accompaniment) - (Sheet Music Scrolling).mp3 to Other
+2026-12-12 16:53:22.656774 - Moved Halloween2007.jpg to Pictures
+2026-12-12 16:53:22.657327 - Moved received_711429413772018.jpeg to Pictures
+2026-12-12 16:53:22.658721 - Moved w26-teach-04-Tyler-Burke2-main.zip to Other
+2026-12-12 16:53:22.659846 - Moved ITM 300 Hands-on Exam 3-1.docx to Documents
+2026-12-12 16:53:22.661470 - Moved design-wireframe-final.png to Pictures
+2026-12-12 16:53:22.662697 - Moved IMG_20241216_123003493.jpg to Pictures
+2026-12-12 16:53:22.666938 - Moved 1000015886.png to Pictures
+2026-12-12 16:53:22.669177 - Moved 2024LeaderGuide-GTC.pdf to Documents
+2026-12-12 16:53:22.672249 - Moved sakila_streaming (1).sql to Other
+2026-12-12 16:53:22.673415 - Moved IMG_4338.jpeg to Pictures
+2026-12-12 16:53:22.674146 - Moved Tyler_Burke_CSE121C_TA_Cover_Letter.pdf to Documents
+2026-12-12 16:53:22.676832 - Moved Completed Dietary Intake.docx to Documents
+2026-12-12 16:53:22.683379 - Moved w26-prove-01-Tyler-Burke2-main.zip to Other
+2026-12-12 16:53:22.687145 - Moved CSE180-Greedy.docx to Documents
+2026-12-12 16:53:22.696789 - Moved IMG_4683.jpeg to Pictures
+2026-12-12 16:53:22.697570 - Moved IMG_20260221_154224875_HDR_AE.jpg to Pictures
+2026-12-12 16:53:22.699779 - Moved Baldwin2_F165374_with_Part2.pptx to Documents
+2026-12-12 16:53:22.703827 - Moved 1000014805.jpg to Pictures
+2026-12-12 16:53:22.705059 - Moved 20170509_142346.jpg to Pictures
+2026-12-12 16:53:22.706315 - Moved Ordering Report.pdf to Documents
+2026-12-12 16:53:22.708198 - Moved friend_tracker.erl to Other
+2026-12-12 16:53:22.709477 - Moved Unknown.jpg to Pictures
+2026-12-12 16:53:22.710592 - Moved 20210916_160508_HDR~2.jpg to Pictures
+2026-12-12 16:53:22.712731 - Moved PracticeExam.pdf to Documents
+2026-12-12 16:53:22.715839 - Moved Liken the Scriptures 1 Nephi - bawesome (1080p, h264, youtube).mp4 to Videos
+2026-12-12 16:53:22.717864 - Moved 1000008355.jpg to Pictures
+2026-12-12 16:53:22.720825 - Moved TA3.pdf to Documents
+2026-12-12 16:53:22.722334 - Moved ChatGPT Image Nov 23, 2025, 10_24_42 PM.png to Pictures
+2026-12-12 16:53:22.724945 - Moved Musical Program.pptx to Documents
+2026-12-12 16:53:22.726361 - Moved NUTR150_Cheat_Sheet_v4.pdf to Documents
+2026-12-12 16:53:22.726977 - Moved cse300_week07_report.docx to Documents
+2026-12-12 16:53:22.727940 - Moved My Jesus - Anne Wilson - Instrumental (Original Key F#) - 6.24.23.mp3 to Other
+2026-12-12 16:53:22.729823 - Moved nutr150_W01_StudyGuide-1.docx to Documents
+2026-12-12 16:53:22.731337 - Moved 20190519_172429.jpg to Pictures
+2026-12-12 16:53:22.732110 - Moved DSCN0040.jpg to Pictures
+2026-12-12 16:53:22.733152 - Moved Project 2 Related Rates Project EXCEL.xlsx to Other
+2026-12-12 16:53:22.735485 - Moved IMG_20241018_171829387_HDR.jpg to Pictures
+2026-12-12 16:53:22.736115 - Moved 1000014806.jpg to Pictures
+2026-12-12 16:53:22.737887 - Moved Project 4 Optimization.pdf to Documents
+2026-12-12 16:53:22.739050 - Moved ITM 300 Skills Lab 3 - Emma kohler- Design and Configuration of Security Groups.docx to Documents
+2026-12-12 16:53:22.740166 - Moved tomcat.zip to Other
+2026-12-12 16:53:22.741320 - Moved utah-idaho-internship-applications-pdf.zip to Other
+2026-12-12 16:53:22.742687 - Moved Algorithm I Use.docx to Documents
+2026-12-12 16:53:22.743868 - Moved cse300_week04_report_v2.docx to Documents
+2026-12-12 16:53:22.745339 - Moved 112 Quiz 8-1.pdf to Documents
+2026-12-12 16:53:22.746794 - Moved Offical_Resume.docx to Documents
+2026-12-12 16:53:22.747900 - Moved ~$e300_week07_report.docx to Documents
+2026-12-12 16:53:22.749530 - Moved ConditionsReport_F165372_003_Andrews.pdf to Documents
+2026-12-12 16:53:22.750815 - Moved IMG_20260525_112859.heic to Pictures
+2026-12-12 16:53:22.752591 - Moved 20180907_170638.jpg to Pictures
+2026-12-12 16:53:22.753658 - Moved www_creativelightmedia_com_265.jpg to Pictures
+2026-12-12 16:53:22.755247 - Moved IMG_20250725_214047260_BURST000_COVER_TOP_AE.jpg to Pictures
+2026-12-12 16:53:22.756458 - Moved Gemini_Generated_Image_9bjwuo9bjwuo9bjw-removebg-preview.png to Pictures
+2026-12-12 16:53:22.757993 - Moved Roblox.dmg to Other
+2026-12-12 16:53:22.759491 - Moved 112 Quiz 5.pdf to Documents
+2026-12-12 16:53:22.760721 - Moved 1000015857.jpg to Pictures
+2026-12-12 16:53:22.762280 - Moved W04 Four Generation Fan Chart Template.docx to Documents
+2026-12-12 16:53:22.763811 - Moved ~$l200c_document_shareItTemplate.docx to Documents
+2026-12-12 16:53:22.765610 - Moved Screenshot 2026-09-24 at 9.44.33 PM.png to Pictures
+2026-12-12 16:53:22.767845 - Moved SpotifyInstaller.zip to Other
+2026-12-12 16:53:22.769290 - Moved 1000015861.heic to Pictures
+2026-12-12 16:53:22.770350 - Moved Luke Combs - Be By You (Official Lyric Video).mp3 to Other
+2026-12-12 16:53:22.771977 - Moved ChatGPT Image Dec 2, 2025, 08_30_40 PM.png to Pictures
+2026-12-12 16:53:22.774114 - Moved mysql-workbench-community-8.0.40-macos-x86_64.dmg to Other
+2026-12-12 16:53:22.776861 - Moved DSC_0861.jpg to Pictures
+2026-12-12 16:53:22.778820 - Moved 2008 Atlantic Hurricane Season.kmz to Other
+2026-12-12 16:53:22.780886 - Moved 20220713_121824.jpg to Pictures
+2026-12-12 16:53:22.782618 - Moved puppies (1).sql to Other
+2026-12-12 16:53:22.784013 - Moved Unit_1_Exam_Notecard_OneSided.pdf to Documents
+2026-12-12 16:53:22.786013 - Moved Screenshot 2026-03-29 000027.png to Pictures
+2026-12-12 16:53:22.787298 - Moved Note Catcher for DBI.docx to Documents
+2026-12-12 16:53:22.789330 - Moved NUTR_150_Exam3_Resource_Document_new.pdf to Documents
+2026-12-12 16:53:22.791495 - Moved Shared Insights #2.docx to Documents
+2026-12-12 16:53:22.793911 - Moved 100_0465.jpg to Pictures
+2026-12-12 16:53:22.796868 - Moved 112 Quiz 7.pdf to Documents
+2026-12-12 16:53:22.798485 - Moved Untitled - July 08, 2026 at 19.17.32.mp4 to Videos
+2026-12-12 16:53:22.800116 - Moved 1000008435.jpg to Pictures
+2026-12-12 16:53:22.801548 - Moved 1000008353.jpg to Pictures
+2026-12-12 16:53:22.803237 - Moved unofficial transcript - 01:14:25.pdf to Documents
+2026-12-12 16:53:22.804763 - Moved 1000013767.jpg to Pictures
+2026-12-12 16:53:22.806114 - Moved friends.zip to Other
+2026-12-12 16:53:22.806779 - Moved 20180223_191215.jpg to Pictures
+2026-12-12 16:53:22.809189 - Moved AcademyCloudFoundations_Module_03 - Student Guide.pdf.pdf to Documents
+2026-12-12 16:53:22.810020 - Moved BYUI Job Board Resume.pdf to Documents
+2026-12-12 16:53:22.810690 - Moved NUTR150_Cheat_Sheet_v2.pdf to Documents
+2026-12-12 16:53:22.811829 - Moved _C8A9540-cleaned.png to Pictures
+2026-12-12 16:53:22.812981 - Moved 100_0882.jpg to Pictures
+2026-12-12 16:53:22.813717 - Moved image2021-10-30 17-13-07-a56f32.jpg to Pictures
+2026-12-12 16:53:22.815734 - Moved Incredibles 2 - Gazerbeam's Memorial Service (Deleted Scene) - Dylan M. (1080p).mp4 to Videos
+2026-12-12 16:53:22.817084 - Moved the last one baby!!.docx to Documents
+2026-12-12 16:53:22.818418 - Moved ask-of-god-joseph-smith-s-first-vision-eng-1080p.mp4 to Videos
+2026-12-12 16:53:22.819854 - Moved Texas Slideshow - July 09, 2026 at 08.15.27.mp4 to Videos
+2026-12-12 16:53:22.822814 - Moved icon_stack_2.png to Pictures
+2026-12-12 16:53:22.825307 - Moved Offical_Resume (1).docx to Documents
+2026-12-12 16:53:22.828573 - Moved Setup Worksheet (6).pdf to Documents
+2026-12-12 16:53:22.830676 - Moved IMG_20260314_124739065_HDR_AE.jpg to Pictures
+2026-12-12 16:53:22.832801 - Moved IMG_20241205_170829920_HDR.jpg to Pictures
+2026-12-12 16:53:22.833919 - Moved Wolfram_14.3.0_MAC_Bndl_DLM.dmg to Other
+2026-12-12 16:53:22.834654 - Moved 20230703_150908.jpg to Pictures
+2026-12-12 16:53:22.837577 - Moved w26-teach-01-Tyler-Burke2-main.zip to Other
+2026-12-12 16:53:22.838804 - Moved Mandy Moore - Only Hope (Karaoke Version) - Sing King (128k).mp3 to Other
+2026-12-12 16:53:22.839372 - Moved IMG_4681.jpeg to Pictures
+2026-12-12 16:53:22.839934 - Moved 112 Quiz 6-1.pdf to Documents
+2026-12-12 16:53:22.840977 - Moved BYUI Job Board Resume (1).pdf to Documents
+2026-12-12 16:53:22.842761 - Moved Progress Report 1206.docx to Documents
+2026-12-12 16:53:22.845203 - Moved Recording of Baldwin 2 Dec 3, 2026 - 11_37 AM.mp4 to Videos
+2026-12-12 16:53:22.846100 - Moved IMG_20250808_103153727_HDR_AE (1).jpg to Pictures
+2026-12-12 16:53:22.846703 - Moved Ordering Report.docx to Documents
+2026-12-12 16:53:22.848668 - Moved CourierF165374R6TBK0CA.PDF to Documents
+2026-12-12 16:53:22.849578 - Moved Tyler Dec 2007 011.jpg to Pictures
+2026-12-12 16:53:22.850759 - Moved ConditionsReport_F165374_Baldwin (1).pdf to Documents
+2026-12-12 16:53:22.853837 - Moved Retro_Replay_Case_Study.docx to Documents
+2026-12-12 16:53:22.854546 - Moved IMG_1611.JPG to Pictures
+2026-12-12 16:53:22.856831 - Moved Setup Worksheet (5).pdf to Documents
+2026-12-12 16:53:22.858038 - Moved 906.jpeg to Pictures
+2026-12-12 16:53:22.858689 - Moved 1000015888-1.heic to Pictures
+2026-12-12 16:53:22.861379 - Moved Savannah_Slater_EDCOR325_Resume.pdf to Documents
+2026-12-12 16:53:22.862226 - Moved IMG_9067.jpg to Pictures
+2026-12-12 16:53:22.863168 - Moved Screenshot 2026-10-28 at 4.32.40 PM (1).png to Pictures
+2026-12-12 16:53:22.864389 - Moved 100_0183 (2).JPG to Pictures
+2026-12-12 16:53:22.865811 - Moved CSE300_Interview_Report_2_Marcus_Williams.docx to Documents
+2026-12-12 16:53:22.867372 - Moved Photos-1-001 (1).zip to Other
+2026-12-12 16:53:22.869781 - Moved BA211Revised Midterm Fasttrack V3-1.pdf to Documents
+2026-12-12 16:53:22.871147 - Moved algorithms_i_use.py.pdf to Documents
+2026-12-12 16:53:22.871893 - Moved IMG_20260329_195954813_HDR.jpg to Pictures
+2026-12-12 16:53:22.873985 - Moved shop.zip to Other
+2026-12-12 16:53:22.875152 - Moved 20150714_174028.jpg to Pictures
+2026-12-12 16:53:22.876124 - Moved IMG_20190612_195819.jpg to Pictures
+2026-12-12 16:53:22.878091 - Moved intro.zip to Other
+2026-12-12 16:53:22.879684 - Moved arduino-ide_2.3.4_macOS_64bit.dmg to Other
+2026-12-12 16:53:22.880374 - Moved ~$e300_informational_interview - Ben Burke.docx to Documents
+2026-12-12 16:53:22.882591 - Moved puppies.sql to Other
+2026-12-12 16:53:22.884152 - Moved Screenshot 2026-01-22 115022.png to Pictures
+2026-12-12 16:53:22.886676 - Moved Screenshot 2026-02-04 011900.png to Pictures
+2026-12-12 16:53:22.888602 - Moved savannah-slater-adventure-expert-resume.pdf to Documents
+2026-12-12 16:53:22.890297 - Moved Survey Site Info.docx to Documents
+2026-12-12 16:53:22.891845 - Moved retro_replay_games_pricing.csv to Other
+2026-12-12 16:53:22.894345 - Moved 1000008413.jpg to Pictures
+2026-12-12 16:53:22.895885 - Moved Daily Notes and Reflections Template [5203].docx to Documents
+2026-12-12 16:53:22.899551 - Moved FSY VARIETY SHOW.pptx to Documents
+2026-12-12 16:53:22.903060 - Moved 2026-08-28_094250.pdf to Documents
+2026-12-12 16:53:22.904207 - Moved W13 BYUI 101 Take Action Report.docx to Documents
+2026-12-12 16:53:22.905813 - Moved quick-oil-s3-static-site.zip to Other
+2026-12-12 16:53:22.908161 - Moved Screenshot_20241201-170540_Indeed Job Search.png to Pictures
+2026-12-12 16:53:22.909344 - Moved Untitled - June 25, 2026 at 11.40.13.mp4 to Videos
+2026-12-12 16:53:22.910564 - Moved CSE180-waste.docx to Documents
+2026-12-12 16:53:22.911760 - Moved puppies (2).sql to Other
+2026-12-12 16:53:22.913911 - Moved IMG_20250808_103153727_HDR_AE.jpg to Pictures
+2026-12-12 16:53:22.915419 - Moved ~$e300_week05_report.docx to Documents
+2026-12-12 16:53:22.916785 - Moved 100_0902.jpg to Pictures
+2026-12-12 16:53:22.917978 - Moved Reservations.xls to Other
+2026-12-12 16:53:22.918555 - Moved 11765440083_69a0237042_o.jpg to Pictures
+2026-12-12 16:53:22.927727 - Moved CourierF165374R0TBK0CA.PDF to Documents
+2026-12-12 16:53:22.928799 - Moved math_procs.zip to Other
+2026-12-12 16:53:22.933028 - Moved Week 7 Default Scenarios.pdf to Documents
+2026-12-12 16:53:22.934921 - Moved Duel of the Fates.mp3 to Other
+2026-12-12 16:53:22.936628 - Moved GuidedLab2Figure1.jpg to Pictures
+2026-12-12 16:53:22.937946 - Moved L4_GL_Mount Rainier USGS Fact Sheet 065-97.pdf to Documents
+2026-12-12 16:53:22.939492 - Moved mysql-workbench-community-8.0.40-macos-arm64 (1).dmg to Other
+2026-12-12 16:53:22.942293 - Moved VPC_Lab_2.docx to Documents
+2026-12-12 16:53:22.943511 - Moved Chris Stapleton - Joy Of My Life (Official Audio) - Chris Stapleton (128k).mp3 to Other
+2026-12-12 16:53:22.944314 - Moved 1000015859.heic to Pictures
+2026-12-12 16:53:22.948543 - Moved Setup Worksheet.pdf to Documents
+2026-12-12 16:53:22.951259 - Moved greedy_report.pdf to Documents
+2026-12-12 16:53:22.952615 - Moved 1000015862.jpg to Pictures
+2026-12-12 16:53:22.954962 - Moved {TB}.png to Pictures
+2026-12-12 16:53:22.957648 - Moved Profile.pdf to Documents
+2026-12-12 16:53:22.958952 - Moved Navigation-Menu-1--Streamline-Ultimate.png to Pictures
+2026-12-12 16:53:22.959562 - Moved Progress Report - 1122.docx to Documents
+2026-12-12 16:53:22.960591 - Moved Facilitator_Requirements_-_Tyler_Burke (1).xlsx to Other
+2026-12-12 16:53:22.962962 - Moved Wedding Slideshow.mp4 to Videos
+2026-12-12 16:53:22.965116 - Moved 100_0917.jpg to Pictures
+2026-12-12 16:53:22.968373 - Moved JetBrains.Rider-2025.3.1.dmg to Other
+2026-12-12 16:53:22.970108 - Moved AcademyCloudFoundations_Module_10 - Student Guide.pdf to Documents
+2026-12-12 16:53:22.971973 - Moved 20240720_082907.jpg to Pictures
+2026-12-12 16:53:22.973459 - Moved CourierF165372_003R1TAK0CA.PDF to Documents
+2026-12-12 16:53:22.974809 - Moved Setup Worksheet (4).pdf to Documents
+2026-12-12 16:53:22.975758 - Moved Greeeeedy algorithm report.docx to Documents
+2026-12-12 16:53:22.976462 - Moved IMG_0286.jpg to Pictures
+2026-12-12 16:53:22.978495 - Moved AirMedia_10.40.165.20.dmg to Other
+2026-12-12 16:53:22.979733 - Moved tyler-burke-zipline-guide-resume.pdf to Documents
+2026-12-12 16:53:22.980486 - Moved 1000014940.png to Pictures
+2026-12-12 16:53:22.981259 - Moved DSC01306.JPG to Pictures
+2026-12-12 16:53:22.982417 - Moved what a waste.docx to Documents
+2026-12-12 16:53:22.983053 - Moved 112 Quiz 2-1.pdf to Documents
+2026-12-12 16:53:22.985351 - Moved TryHackMeIntro.docx to Documents
+2026-12-12 16:53:22.986791 - Moved sakila_streaming (2).sql to Other
+2026-12-12 16:53:22.990745 - Moved ITM 300 Skills Lab 5 - EC2 Instances.docx to Documents
+2026-12-12 16:53:22.995811 - Moved IMG_3780.jpeg to Pictures
+2026-12-12 16:53:22.997189 - Moved Tyler_Burke_BUS301_TA_Cover_Letter.pdf to Documents
+2026-12-12 16:53:23.000742 - Moved Week 3_ Ordinances and Covenants.docx to Documents
+2026-12-12 16:53:23.002459 - Moved 20170830_073048.jpg to Pictures
+2026-12-12 16:53:23.003259 - Moved received_769281531083714.jpeg to Pictures
+2026-12-12 16:53:23.004382 - Moved AcademyCloudFoundations_Module_08 - Student Guide.pdf to Documents
+2026-12-12 16:53:23.009730 - Moved NUTR150_W03_Case Study_Lesson 3_Courtney Dietary Intake.pdf to Documents
+2026-12-12 16:53:23.011319 - Moved IMG_0786.jpeg to Pictures
+2026-12-12 16:53:23.012743 - Moved Savannah_Slater_EDCOR325_Cover_Letter.pdf to Documents
+2026-12-12 16:53:23.014456 - Moved IMG_20260306_135803134_HDR_AE.jpg to Pictures
+2026-12-12 16:53:23.016144 - Moved engine-removebg-preview.png to Pictures
+2026-12-12 16:53:23.018420 - Moved MicrosoftTeams-video (1).mp4 to Videos
+2026-12-12 16:53:23.019519 - Moved puppies_unnormalized.xlsx to Other
+2026-12-12 16:53:23.020089 - Moved IMG_20260510_131737921_HDR_AE.jpg to Pictures
+2026-12-12 16:53:23.021104 - Moved AcademyCloudFoundations_Module_05 - Student Guide.pdf to Documents
+2026-12-12 16:53:23.026945 - Moved IMG_20260103_205841953_AE.jpg to Pictures
+2026-12-12 16:53:23.028057 - Moved _C8A9203.jpg to Pictures
+2026-12-12 16:53:23.029624 - Moved Baldwin 2.pptx to Documents
+2026-12-12 16:53:23.030275 - Moved 20150402_135737.jpg to Pictures
+2026-12-12 16:53:23.033270 - Moved image2.jpeg to Pictures
+2026-12-12 16:53:23.034469 - Moved NUTR150_W01_Handout-Calculating_Calories.pdf to Documents
+2026-12-12 16:53:23.036527 - Moved CSE 180 Ordering report.docx to Documents
+2026-12-12 16:53:23.051319 - Moved FinalExamStudyGuide_201.pdf to Documents
+2026-12-12 16:53:23.053811 - Moved 87960439ffe611edb98deeeeac1ee2f778c5f142-1080p-en.mp4 to Videos
+2026-12-12 16:53:23.056037 - Moved Lego Breaking Sound Effect.mp3 to Other
+2026-12-12 16:53:23.058177 - Moved IMG_20261030_133326096_HDR_AE.jpg to Pictures
+2026-12-12 16:53:23.059943 - Moved Abrio ITM 300 Skills Lab 3 - Design and Configuration of Security Groups.docx to Documents
+2026-12-12 16:53:23.065022 - Moved ITM 300 Hands-on Exam 3-finished.odt to Other
+2026-12-12 16:53:23.065976 - Moved AcademyCloudFoundations_Module_04 - Student Guide.pdf to Documents
+2026-12-12 16:53:23.067904 - Moved wdd231_document_progressReportTemplate.docx to Documents
+2026-12-12 16:53:23.145841 - Moved Greatest Presentation.pptx to Documents
+2026-12-12 16:53:23.148532 - Moved Lab_5_ITM300.docx to Documents
+2026-12-12 16:53:23.150459 - Moved w06-market-trend-analysis.pptx to Documents
+2026-12-12 16:53:23.153686 - Moved ACCTG_210_Exam_2_Cheat_Sheet (1).pdf to Documents
+2026-12-12 16:53:23.155006 - Moved MicrosoftTeams-video.mp4 to Videos
+2026-12-12 16:53:23.155733 - Moved IMG_20260111_093139.jpg to Pictures
+2026-12-12 16:53:23.156297 - Moved IMG_4287.JPG to Pictures
+2026-12-12 16:53:23.157350 - Moved ChatGPT Image Nov 23, 2025, 10_22_14 PM.png to Pictures
+2026-12-12 16:53:23.158431 - Moved IMG_9984.jpg to Pictures
+2026-12-12 16:53:23.159207 - Moved IMG_4687.jpeg to Pictures
+2026-12-12 16:53:23.160672 - Moved Intership CV.pdf to Documents
+2026-12-12 16:53:23.161280 - Moved 20221219_183732.jpg to Pictures
+2026-12-12 16:53:23.161793 - Moved 20160322_162607.jpg to Pictures
+2026-12-12 16:53:23.162762 - Moved 20200706_094434.jpg to Pictures
+2026-12-12 16:53:23.163344 - Moved IMG_4691.jpeg to Pictures
+2026-12-12 16:53:23.175656 - Moved Unit 1 Exam Review Sheet.docx to Documents
+2026-12-12 16:53:23.176358 - Moved AcademyCloudFoundations_Module_09  - Student Guide.pdf to Documents
+2026-12-12 16:53:23.177760 - Moved House-Chimney--Streamline-Ultimate.svg to Other
+2026-12-12 16:53:23.179653 - Moved retro_replay_customers_sales.csv to Other
+2026-12-12 16:53:23.181258 - Moved 20150826_074152.jpg to Pictures
+2026-12-12 16:53:23.183983 - Moved AcademyCloudFoundations_Module_07 - Student Guide.pdf to Documents
+2026-12-12 16:53:23.188656 - Moved Graphs and Choices report-1.docx to Documents
+2026-12-12 16:53:23.189967 - Moved 20160319_162708.jpg to Pictures
+2026-12-12 16:53:23.193099 - Moved GitHubDesktop-x64.zip to Other
+2026-12-12 16:53:23.193985 - Moved ConditionsReport_F165374_Baldwin.pdf to Documents
+2026-12-12 16:53:23.195315 - Moved IMG_20260723_102947073_HDR_AE.jpg to Pictures
+2026-12-12 16:53:23.196071 - Moved 20150402_143648.jpg to Pictures
+2026-12-12 16:53:23.196704 - Moved 100B0761.jpg to Pictures
+2026-12-12 16:53:23.197790 - Moved sakila_streaming.sql to Other
+2026-12-12 16:53:23.198429 - Moved Week 3_ Ordinances and Covenants (1).docx to Documents
+2026-12-12 16:53:23.199083 - Moved AcademyCloudFoundations_Module_06 - Student Guide.pdf to Documents
+2026-12-12 16:53:23.201562 - Moved ~$ek 7_ Personal Revelation  - Fixed.docx to Documents
+2026-12-12 16:53:23.204469 - Moved 964520F77536DA69F2879A0EC69AC946A1CF8AEC-1080p-en.mp4 to Videos
+2026-12-12 16:53:23.206218 - Moved Setup Worksheet (3).pdf to Documents
+2026-12-12 16:53:23.208063 - Moved 20200613_183247.jpg to Pictures
+2026-12-12 16:53:23.211724 - Moved 1000009342.jpg to Pictures
+2026-12-12 16:53:23.212675 - Moved Minecraft.dmg to Other
+2026-12-12 16:53:23.215589 - Moved ttsMP3.com_VoiceText_2025-1-25_14-8-13.mp3 to Other
+2026-12-12 16:53:23.217312 - Moved videoplayback.mp4 to Videos
+2026-12-12 16:53:23.221340 - Moved Setup Worksheet (2).pdf to Documents
+2026-12-12 16:53:23.227643 - Moved toy_rocket-removebg-preview.png to Pictures
+2026-12-12 16:53:23.229770 - Moved BYUI Job Board Resume (2).pdf to Documents
+2026-12-12 16:53:23.230577 - Moved IMG_20251210_101847.heic to Pictures
+2026-12-12 16:53:23.232153 - Moved Tangled - I've Got a Dream (HD).mp3 to Other
+2026-12-12 16:53:23.233448 - Moved CSE 180 Graphs.docx to Documents
+2026-12-12 16:53:23.236128 - Moved PlateBoundaryAssignment.kmz to Other
+2026-12-12 16:53:23.237322 - Moved Screenshot 2026-10-28 at 4.32.40 PM.png to Pictures
+2026-12-12 16:53:23.239416 - Moved Photos-1-001.zip to Other
+2026-12-12 16:53:23.241189 - Moved WhatIsThisJoy_LyricVideo.mp4 to Videos
+2026-12-12 16:53:23.242764 - Moved savannah-slater-adventure-expert-cover-letter.pdf to Documents
+2026-12-12 16:53:23.244430 - Moved Sakila Streaming Schema Guide.pdf to Documents
+2026-12-12 16:53:23.245770 - Moved IMG_20260106_150739983_HDR_AE.jpg to Pictures
+2026-12-12 16:53:23.246966 - Moved GL1_2021.pdf to Documents
+2026-12-12 16:53:23.247896 - Moved Tyler Dec2015.JPG to Pictures
+2026-12-12 16:53:23.248799 - Moved IMG_20260320_191305072_HDR_AE.jpg to Pictures
+2026-12-12 16:53:23.249767 - Moved IMG_4690.jpeg to Pictures
+2026-12-12 16:53:23.251232 - Moved GESCI 201.kmz to Other
+2026-12-12 16:53:23.253897 - Moved AcademyCloudFoundations_Module_01 - Student Guide.pdf to Documents
+2026-12-12 16:53:23.255139 - Moved IMG_20250809_204518041_HDR_AE.jpg to Pictures
+2026-12-12 16:53:23.256278 - Moved cse300_informational_interview.docx to Documents
+2026-12-12 16:53:23.257279 - Moved IMG_4686.jpeg to Pictures
+2026-12-12 16:53:23.259203 - Moved IMG_1338.jpg to Pictures
+2026-12-12 16:53:23.260635 - Moved back.png to Pictures
+2026-12-12 16:53:23.261587 - Moved Wasteful Report.docx to Documents
+2026-12-12 16:53:23.262802 - Moved IMG_20250122_192235179~2.jpg to Pictures
+2026-12-12 16:53:23.264444 - Moved AcademyCloudFoundations_Module_02 - Student Guide.pdf to Documents
+2026-12-12 16:53:23.265592 - Moved Report.pdf to Documents
+2026-12-12 16:53:23.266737 - Moved Monthly Inspection Blank Copy.xlsx to Other
+2026-12-12 16:53:23.268534 - Moved Tyler Burke Resume.pdf to Documents
+2026-12-12 16:53:23.269371 - Moved Tyler1 Nov2009.jpg to Pictures
+2026-12-12 16:53:23.271615 - Moved Untitled design.png to Pictures
+2026-12-12 16:53:23.273290 - Moved ~$d231_document_progressReportTemplate (1).docx to Documents
+2026-12-12 16:53:23.274582 - Moved 02-prove_response.docx to Documents
+2026-12-12 16:53:23.275749 - Moved ChatGPT Image Nov 24, 2025, 10_22_08 PM.png to Pictures
+2026-12-12 16:53:23.278223 - Moved 20250920_155913.mp4 to Videos
+2026-12-12 16:53:23.280030 - Moved Screenshot 2026-09-24 at 9.44.20 PM.png to Pictures
+2026-12-12 16:53:23.281529 - Moved w26-prove-02-Tyler-Burke2-main.zip to Other
+2026-12-12 16:53:23.283614 - Moved ACCTG_210_Exam_2_One_Page_Cheat_Sheet.pdf to Documents
+2026-12-12 16:53:23.285231 - Moved wxsetup.dmg to Other
+2026-12-12 16:53:23.286807 - Moved Task #5--Exploring the Product Rule-3.pdf to Documents
+2026-12-12 16:53:23.287758 - Moved Graphs.docx to Documents
+2026-12-12 16:53:23.288989 - Moved ChatGPT Image Nov 23, 2025, 10_19_56 PM.png to Pictures
+2026-12-12 16:53:23.289872 - Moved Messenger_creation_B3F65149-41E7-4B62-B00F-B9A2EA466768.jpeg to Pictures
+2026-12-12 16:53:23.292087 - Moved Chris Lawyer.docx to Documents
+2026-12-12 16:53:23.293486 - Moved Reflect Questions - W02 Product Lab 2 .docx to Documents
+2026-12-12 16:53:23.294981 - Moved Ropes Course Interview Questions.docx to Documents
+2026-12-12 16:53:23.297082 - Moved Mr Incredible Becoming canny Meme Happy Version - Template.mp4 to Videos
+2026-12-12 16:53:23.298558 - Moved Scotty McCreery - This Is It - Scotty McCreery Official (128k).mp3 to Other
+2026-12-12 16:53:23.299351 - Moved IMG_5473.jpeg to Pictures
+2026-12-12 16:53:23.300046 - Moved M4 Graphs & Choices.docx to Documents
+2026-12-12 16:53:23.301688 - Moved internship-applications-round-2.zip to Other
