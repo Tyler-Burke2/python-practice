@@ -30,6 +30,4 @@ Intermediate, and Difficult.
 
 ## Concepts Practiced
 
-## Concepts Practiced
-
 Loops • Functions • Conditionals • Error handling • File handling • JSON persistence • Dictionaries • Game loops • Automation • `enumerate()` • F-string formatting
