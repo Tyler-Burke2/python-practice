@@ -26,6 +26,7 @@ Intermediate, and Difficult.
   folder by file extension, but only files 3 days old or
   older. Includes dry-run preview, duplicate protection,
   and move logging
+- **Expense Tracker** — Menu-driven CLI app to add and view expenses, total spending by category, and save/load data with JSON
 
 ## Concepts Practiced
 
